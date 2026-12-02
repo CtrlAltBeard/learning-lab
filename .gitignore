@@ -1,0 +1,12 @@
+# Never commit real environment details
+.env
+*.env
+secrets/
+# OS noise
+.DS_Store
+Thumbs.db
+# Editor scratch
+*.swp
+*~
+MIGRATION.md
+topic-template.md

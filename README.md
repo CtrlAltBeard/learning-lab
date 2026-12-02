@@ -23,7 +23,6 @@ lessons.
 | [`python/`](python/) | Fundamentals, automation scripts, projects | 🟢 Active |
 | [`cybersecurity/`](cybersecurity/) | TryHackMe, homelab, SIEM, security automation | 🟢 Active |
 | [`networking/`](networking/) | DNS, core protocols, network tooling | 🟡 Growing |
-| [`web/`](web/) | Programming course notes: git, HTML/CSS, web forms | 🟢 Active |
 | [`ai/`](ai/) | Agent design, AI-assisted workflows, automation priorities | 🟡 Growing |
 | [`git/`](git/) | Git/GitHub workflows, PR reviews, branching | 🟡 Growing |
 | [`projects/`](projects/) | Index of my shipped project repos | 🔗 Links out |

@@ -21,10 +21,10 @@ in this repo mirrors that: notes go in the week's README, projects get their own
 | Week | Topic | Status |
 | ---- | ----- | ------ |
 | 1 | Version control (Git & GitHub) | ✅ Done |
-| 2 | Collecting and formatting data (web forms) | 🚧 In progress |
-| 3 | Querying data, considering presentation | ⬜ Not started |
-| 4 | Programming fundamentals | ⬜ Not started |
-| 5 | Comparisons, assertions and breaking down problems | ⬜ Not started |
+| 2 | Collecting and formatting data (web forms) | ✅ Done |
+| 3 | Querying data, considering presentation | ✅ Done|
+| 4 | Programming fundamentals | ✅ Done |
+| 5 | Comparisons, assertions and breaking down problems | 🚧 In progress |
 | 6 | Test cases with Jest | ⬜ Not started |
 | 7 | Grouping data: Arrays and Loops | ⬜ Not started |
 | 8 | Grouping data: Objects | ⬜ Not started |

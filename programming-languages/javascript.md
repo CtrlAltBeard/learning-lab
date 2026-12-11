@@ -60,7 +60,34 @@ The course language: HYF Intro to Programming, weeks 4-5 so far. Very basics, le
 * mocha = the test runner; chai = the assertion library.
 * Sample tests = the specification written as code. When a test fails, the output names which `it(...)` broke.
 
-## Lessons that stuck
+### Assertions & debugging basics
+
+- **Crash vs failed assertion** — a `ReferenceError` stops the whole file at that
+  line; nothing after it runs. A failed `console.assert` prints one line and the
+  program carries on.
+- **Silence is how success looks** — a passing `console.assert` prints nothing.
+  End a test file with a `console.log("end of file reached")` receipt:
+  receipt visible + no scream = genuinely passed. Silence alone could mean you
+  tested nothing.
+- **REPL echoes** — the REPL prints what each statement was worth (`undefined`
+  for declarations and `console.assert` calls). That echo is not a failure; a
+  real failure prints an extra `Assertion failed: ...` line.
+- **Names vs words** — `"vanilla"` (quotes) is text; `vanilla` (no quotes) means
+  "find something with this name". Bare word + nothing by that name →
+  `ReferenceError`. Same error family for variables and functions: a name the
+  machine doesn't know.
+
+#### Assertion pattern
+
+```js
+const currentOutput = someFunction("input");
+const targetOutput = "expected value";
+console.assert(
+  currentOutput === targetOutput,
+  `current output: ${currentOutput}, target output: ${targetOutput}`
+);
+
+### Lessons that stuck
 
 * A function uses its parameter, not a global outside it. Globals = reading the neighbour's mail. Works by accident locally, `ReferenceError` on Codewars.
 * The error message names the symptom, not the cause: `replaceAll(",","")` with a missing comma reports "missing )" from far away. Read what it names, then look one line up.

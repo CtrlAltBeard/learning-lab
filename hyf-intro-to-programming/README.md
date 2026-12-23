@@ -24,8 +24,8 @@ in this repo mirrors that: notes go in the week's README, projects get their own
 | 2 | Collecting and formatting data (web forms) | ✅ Done |
 | 3 | Querying data, considering presentation | ✅ Done|
 | 4 | Programming fundamentals | ✅ Done |
-| 5 | Comparisons, assertions and breaking down problems | 🚧 In progress |
-| 6 | Test cases with Jest | ⬜ Not started |
+| 5 | Comparisons, assertions and breaking down problems | ✅ Done|
+| 6 | Test cases with Jest | 🚧 In progress |
 | 7 | Grouping data: Arrays and Loops | ⬜ Not started |
 | 8 | Grouping data: Objects | ⬜ Not started |
 | 9 | The DOM | ⬜ Not started |
